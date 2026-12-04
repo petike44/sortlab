@@ -22,9 +22,7 @@ button { cursor: pointer; font: inherit; color: inherit; }
 .loading { padding: 40px; color: var(--muted); }
 
 .page {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 28px 24px 48px;
+  padding: 28px clamp(16px, 3vw, 48px) 48px;
 }
 
 .top {
